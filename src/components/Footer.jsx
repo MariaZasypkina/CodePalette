@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const socials = [
   { label: "GitHub", href: "https://github.com/MariaZasypkina" },
@@ -36,6 +37,26 @@ export default function Footer() {
         © 2026 Creative Code Palette. A project by CCP Studio. All rights
         reserved.
       </h5>
+      <nav className="mt-2 flex flex-wrap justify-center gap-x-5 gap-y-1 text-sm font-medium">
+        <Link to="/services" className="hover:text-lavender">
+          Services
+        </Link>
+        <Link to="/pricing" className="hover:text-lavender">
+          Pricing
+        </Link>
+        <Link to="/projects" className="hover:text-lavender">
+          Projects
+        </Link>
+        <Link to="/blog" className="hover:text-lavender">
+          Blog
+        </Link>
+        <Link to="/about" className="hover:text-lavender">
+          About Us
+        </Link>
+        <Link to="/contact" className="hover:text-lavender">
+          Contact
+        </Link>
+      </nav>
     </footer>
   );
 }

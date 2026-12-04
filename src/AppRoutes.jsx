@@ -16,6 +16,8 @@ import Contact from "./pages/Contact";
 import QuizPage from "./pages/QuizPage";
 import Pricing from "./pages/Pricing";
 import HrPortfolio from "./pages/HrPortfolio";
+import Blog from "./pages/Blog";
+import BlogPost from "./pages/BlogPost";
 
 
 export default function AppRoutes() {
@@ -28,6 +30,8 @@ export default function AppRoutes() {
       <Route path="/contact" element={<Contact />} />
       <Route path="/quiz" element={<QuizPage />} />
       <Route path="/pricing" element={<Pricing />} />
+      <Route path="/blog" element={<Blog />} />
+      <Route path="/blog/:slug" element={<BlogPost />} />
       <Route path="/shop" element={<Shop />} />
       <Route path="/play-and-win" element={<PlayAndWin />} />
       <Route path="/arthive" element={<ArtHive />} />
