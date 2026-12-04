@@ -1,0 +1,245 @@
+// Studio blog articles. Each entry mirrors a published Mon/Wed/Fri social post:
+// the title, the original publication date, the full caption text, and the
+// framed cover image (stored under public/blog/). New approved drafts are
+// added at the top, newest first. Holiday posts are NOT published here.
+export const blogPosts = [
+  {
+    slug: "your-website-works-while-you-sleep",
+    title: "Your website works while you sleep",
+    date: "2026-12-02",
+    dateLabel: "December 2, 2026",
+    image: "/blog/website-after-hours-framed.jpg",
+    excerpt: "Your website never clocks out.",
+    body: [
+      "Your website never clocks out. Long after you have locked up for the night, it is still there, answering questions, showing your work, and taking enquiries from people who found you at midnight. That is the quiet job of a good site, and it is why the details matter: clear hours, a phone number that is easy to find, a contact form that actually works, and pages that load fast on a phone in bed.",
+      "A website that only works during business hours is doing half its job. If yours goes quiet after five, we would love to wake it up.",
+    ],
+  },
+  {
+    slug: "why-real-photos-beat-stock-photos",
+    title: "Why real photos of your business beat stock photos",
+    date: "2026-11-30",
+    dateLabel: "November 30, 2026",
+    image: "/blog/real-photos-beat-stock-framed.jpg",
+    excerpt: "Stock photos are easy, and that is the problem.",
+    body: [
+      "Stock photos are easy, and that is the problem. Visitors have seen the same smiling handshake and the same spotless desk a hundred times, and they scroll right past. Your own photos do something stock never can: they show the real place, the real people, the work as it actually happens.",
+      "A photo of your shop, your team, even a slightly messy workbench tells a visitor this business is real and it is here. You do not need a professional shoot to start. A phone, decent light, and a tidy corner are enough. If your site still runs on stock, try swapping a few of those in for the real thing.",
+    ],
+  },
+  {
+    slug: "why-a-slow-website-quietly-loses-customers",
+    title: "Why a slow website quietly loses customers",
+    date: "2026-11-27",
+    dateLabel: "November 27, 2026",
+    image: "/blog/slow-website-snail-framed.jpg",
+    excerpt: "Most people will not wait for a slow website.",
+    body: [
+      "Most people will not wait for a slow website. If a page takes more than a few seconds to load, they are gone, and they rarely come back to try again. The cause is usually simple: photos that were never resized, a video that plays itself, or a page carrying more than it needs to.",
+      "We check every site we build for speed before it goes live, because a fast site respects the visitor's time. If your site feels sluggish, it is worth a look. A few small fixes can be the difference between a visitor who stays and one who quietly leaves.",
+    ],
+  },
+  {
+    slug: "when-we-rebuild-your-website",
+    title: "When we rebuild your website, nothing you earned gets lost",
+    date: "2026-11-25",
+    dateLabel: "November 25, 2026",
+    image: "/blog/website-rebuild-keep-what-you-earned-framed.jpg",
+    excerpt: "A lot of business owners put off rebuilding their website because they are afraid of losing what they already have.",
+    body: [
+      "A lot of business owners put off rebuilding their website because they are afraid of losing what they already have. The Google rankings, the old links people bookmarked, the pages that bring in customers every week. That fear makes sense, and it is exactly why a rebuild should be handled with care.",
+      "When we rebuild a site, we map every old page to its new home, set up redirects so no link goes dead, and keep the words and pages that already work for you. A fresh design should feel like moving into a better house, not starting over from nothing. If your site is tired but still earning its keep, we would love to take a look at it.",
+    ],
+  },
+  {
+    slug: "getting-found-on-google",
+    title: "Getting found on Google: the simple stuff that actually works",
+    date: "2026-11-23",
+    dateLabel: "November 23, 2026",
+    image: "/blog/getting-found-on-google-framed.jpg",
+    excerpt: "When someone nearby searches for what you do, your website has to show up, and it has to look like the right answer.",
+    body: [
+      "When someone nearby searches for what you do, your website has to show up, and it has to look like the right answer. Most of the work is not mysterious. It starts with the basics: your business name, address, and hours written the same way everywhere, a Google Business Profile that is actually filled in, and pages that say plainly what you do and where you do it.",
+      "Reviews help too, the honest kind from real customers. None of this is a trick, and nobody can promise you the top spot overnight. But a site built with these pieces in place gives Google something real to point at. If people cannot find you, we would love to help.",
+    ],
+  },
+  {
+    slug: "why-the-about-page-matters",
+    title: "Why the About page matters more than most businesses think",
+    date: "2026-11-20",
+    dateLabel: "November 20, 2026",
+    image: "/blog/about-page-matters-framed.jpg",
+    excerpt: "Most small business websites treat the About page like an afterthought, a few lines squeezed in after the services and the contact form.",
+    body: [
+      "Most small business websites treat the About page like an afterthought, a few lines squeezed in after the services and the contact form. We think that is backwards. People buy from people they trust, and the About page is where that trust starts.",
+      "It is the one place on your site where a visitor can meet the person behind the work, hear why you started, and decide whether you sound like someone they want to work with. A good About page does not need to be long. It needs to be honest, specific, and in your own voice. If yours still says nothing but 'we are a team of professionals,' it might be time to rewrite it.",
+    ],
+  },
+  {
+    slug: "small-accessibility-habits",
+    title: "Small accessibility habits that make your website work for everyone",
+    date: "2026-11-18",
+    dateLabel: "November 18, 2026",
+    image: "/blog/website-accessibility-framed.jpg",
+    excerpt: "Most people build a website for the visitors they can see, and forget the ones they cannot.",
+    body: [
+      "Most people build a website for the visitors they can see, and forget the ones they cannot. A good site works for everyone: text big enough to read without squinting, buttons that make sense when a screen reader reads them out loud, and colors with enough contrast that nobody has to guess.",
+      "These are small choices, and they cost almost nothing to get right at the start. Fixing them later is a different story. If you have never tried navigating your own site with a keyboard alone, it is worth ten minutes of your time. You might be surprised at what you find. And if it needs help, we would love to look at it with you.",
+    ],
+  },
+  {
+    slug: "does-your-website-pass-the-phone-test",
+    title: "Does your website pass the phone test?",
+    date: "2026-11-16",
+    dateLabel: "November 16, 2026",
+    image: "/blog/phone-test-framed.jpg",
+    excerpt: "Most people will meet your business on a phone, probably while waiting in line or sitting in a car.",
+    body: [
+      "Most people will meet your business on a phone, probably while waiting in line or sitting in a car. If your site is hard to read on that small screen, if the buttons are tiny or the text runs off the edge, they will leave before they ever learn what you do.",
+      "We check every site we build on a real phone, not just a shrunken desktop view. The menu should fit a thumb, the phone number should tap to call, and the most important thing should be visible without scrolling. If you have not looked at your own site on a phone lately, try it today. You might be surprised.",
+    ],
+  },
+  {
+    slug: "how-we-choose-colors-and-type",
+    title: "How we choose colors and type for a client",
+    date: "2026-11-13",
+    dateLabel: "November 13, 2026",
+    image: "/blog/choosing-colors-type.jpg",
+    excerpt: "Every website we build starts with a question that has nothing to do with code: what should this business feel like?",
+    body: [
+      "Every website we build starts with a question that has nothing to do with code: what should this business feel like? A bakery and a law firm should not wear the same colors, and they should not speak in the same voice either.",
+      "So before we open a design tool, we look at who the business serves, what its rivals look like, and which colors and letterforms feel honest for that world. The palette and the type do the quiet work of telling visitors who you are, before they read a single word. If your site feels a little off and you cannot say why, the colors and the type are a good place to start looking.",
+    ],
+  },
+  {
+    slug: "how-long-does-a-website-take-to-build",
+    title: "How long does a website actually take to build?",
+    date: "2026-11-11",
+    dateLabel: "November 11, 2026",
+    image: "/blog/how-long-website-takes-path.jpg",
+    excerpt: "People ask us how long a website takes, and the honest answer is that most small business sites we build take four to six weeks.",
+    body: [
+      "People ask us how long a website takes, and the honest answer is that most small business sites we build take four to six weeks. The first week is mostly talking. We learn what you do, who your customers are, and what the site has to do for them.",
+      "Then comes the design, the words, and the build, with a round or two of changes along the way. The part that usually slows things down is not the building. It is waiting on photos, text, or a decision that got stuck. If you have a date in mind, tell us early. We will tell you honestly whether it fits.",
+    ],
+  },
+  {
+    slug: "before-you-hire-a-web-designer",
+    title: "Before you hire a web designer: the questions worth asking",
+    date: "2026-11-09",
+    dateLabel: "November 9, 2026",
+    image: "/blog/before-you-hire-designer.jpg",
+    excerpt: "Before you hire a web designer, it is worth asking a few questions.",
+    body: [
+      "Before you hire a web designer, it is worth asking a few questions. Not to test them, just to see how they think. Who writes the words on the site? What happens after launch, when something needs fixing? Will you be able to update the site yourself? How do they decide what goes on the homepage, and what stays off?",
+      "A good designer will answer all of that plainly, with examples instead of jargon. If the answers feel vague or rushed, that tells you something too. We like these conversations. If you are thinking about a new website, tell us what you have in mind, and we will tell you honestly what would help.",
+    ],
+  },
+  {
+    slug: "after-launch-the-first-weeks",
+    title: "After launch: the first weeks",
+    date: "2026-11-06",
+    dateLabel: "November 6, 2026",
+    image: "/blog/after-launch-care.jpg",
+    excerpt: "Launching a website feels like the finish line, but honestly it is more like moving day.",
+    body: [
+      "Launching a website feels like the finish line, but honestly it is more like moving day. The boxes are in, and now you get to live in the place. In the first weeks after a launch, we stay close.",
+      "We watch how visitors move through the pages, fix the little things that only show up once real people start clicking, and check that the site loads well on a phone, not just on our screens. A website is not something you finish and forget. It is a place your business lives, and it deserves a bit of care after the keys change hands. If yours could use that kind of attention, we would love to help.",
+    ],
+  },
+  {
+    slug: "holiday-ready-website",
+    title: "Holiday-ready website: 5 things to fix before the season",
+    date: "2026-11-04",
+    dateLabel: "November 4, 2026",
+    image: "/blog/holiday-gift-prep-real.jpg",
+    excerpt: "The holidays are about six weeks away, which means your website is about to face its busiest season of the year.",
+    body: [
+      "The holidays are about six weeks away, which means your website is about to face its busiest season of the year. Before the rush starts, here is what we check for our clients: holiday hours written out clearly, a homepage that says what's seasonal right now, gift or booking options easy to find, a contact form that actually works, and pages that load fast on a phone.",
+      "None of this is glamorous, and all of it decides whether a December visitor becomes a customer. If your site could use a careful look before the season, we are taking on a few holiday-prep projects this month. Tell us what you sell, and we will tell you honestly what would help.",
+    ],
+  },
+  {
+    slug: "meet-the-studio-tools-we-love",
+    title: "Meet the studio / tools we love",
+    date: "2026-11-02",
+    dateLabel: "November 2, 2026",
+    image: "/blog/tools-we-love.jpg",
+    excerpt: "Every website we build rests on tools we trust.",
+    body: [
+      "Every website we build rests on tools we trust. Fast hosting, so pages load before visitors lose patience. A security layer that keeps the site safe without any drama. An editor that lets a busy owner update text or swap a photo in minutes, no developer needed.",
+      "We picked each one the slow way: by using it on real projects and watching how it behaves over time. Tools come and go, but our test never changes: does this make the clients life easier? If your website feels like a chore to update, we can fix that. That is the kind of work we love.",
+    ],
+  },
+  {
+    slug: "website-mistakes-we-see-most-often",
+    title: "Website mistakes we see most often",
+    date: "2026-10-30",
+    dateLabel: "October 30, 2026",
+    image: "/blog/website-mistakes-comic.jpg",
+    excerpt: "We see a lot of websites built with good intentions and a few fixable mistakes.",
+    body: [
+      "We see a lot of websites built with good intentions and a few fixable mistakes. The most common ones: no clear call to action, so visitors browse and leave; slow loading, especially on phones; and pages that describe the business instead of answering the customer's question.",
+      "Small fixes matter. One clear button, honest photos, and a page that loads fast will do more than most redesigns. We fix these for a living. If your site feels off but you cannot put your finger on it, send us a note. Sometimes it takes one honest look to know where to start.",
+    ],
+  },
+  {
+    slug: "template-vs-custom-website",
+    title: "Template vs custom website: an honest comparison",
+    date: "2026-10-28",
+    dateLabel: "October 28, 2026",
+    image: "/blog/template-vs-custom.jpg",
+    excerpt: "Template or custom? It is a question we hear a lot, and the honest answer is that both can work.",
+    body: [
+      "Template or custom? It is a question we hear a lot, and the honest answer is that both can work. A template is a good fit when you need something simple, quick, and affordable, and you are happy to work within its limits. A custom website makes sense when your business has outgrown that shape, when you need specific features, a clearer structure, or a design that really feels like yours.",
+      "The wrong choice is usually not the template or the custom build. It is paying for more than you need, or settling for less than your business has grown into. If you are not sure which side you are on, we are glad to talk it through.",
+    ],
+  },
+  {
+    slug: "how-much-does-a-website-cost",
+    title: "How much does a website cost and what drives the price",
+    date: "2026-10-26",
+    dateLabel: "October 26, 2026",
+    image: "/blog/website-cost-comic.jpg",
+    excerpt: "One question we hear more than any other is also the hardest to answer in one line: how much does a website cost?",
+    body: [
+      "One question we hear more than any other is also the hardest to answer in one line: how much does a website cost?",
+      "It depends on what the site has to do. A simple site with a few pages costs less than one with online booking, a shop, or custom features. Design time, content, and help after launch all play a part too.",
+      "That is why we start with a conversation about your business and your goals, and then give a clear price for the work, not a vague range.",
+      "If you have been putting off a new site because you were unsure about the cost, tell us what you need. We will talk it through.",
+    ],
+  },
+  {
+    slug: "what-actually-makes-a-website-sell",
+    title: "What actually makes a website sell",
+    date: "2026-10-21",
+    dateLabel: "October 21, 2026",
+    image: "/blog/what-makes-website-sell.jpg",
+    excerpt: "Why do some websites sell and others just sit there? It's rarely about the design budget.",
+    body: [
+      "Why do some websites sell and others just sit there? It's rarely about the design budget.",
+      "Websites that sell usually get a few quiet things right. You understand what the business does in the first few seconds. The page answers the question you're really asking: why them. There is one clear next step, not ten buttons competing for attention. It loads fast, looks right on your phone, and feels like real people stand behind it.",
+      "Most of this isn't magic. It's thinking about what a visitor needs before they click away.",
+      "Take an honest look at your homepage. Does it do all of that?",
+    ],
+  },
+  {
+    slug: "how-we-work",
+    title: "How we work",
+    date: "2026-10-19",
+    dateLabel: "October 19, 2026",
+    image: "/blog/how-we-work.jpg",
+    excerpt: "People often ask how we work, so here it is in plain words.",
+    body: [
+      "People often ask how we work, so here it is in plain words.",
+      "First, we talk. Before anything gets designed, we want to understand your business and the people you hope to reach. A website that doesn't know its audience is just decoration.",
+      "Then we build. You see the work as it takes shape, and we keep the conversation going the whole way. No big reveal at the end, no jargon in between.",
+      "When it is live, we hand you the keys and stay around for questions. Your site should be something you own and understand, not something you need us for every little change.",
+      "That is the whole process. Careful work, honest communication, and a website you will be glad to share.",
+    ],
+  },
+];
+
+export function getPostBySlug(slug) {
+  return blogPosts.find((post) => post.slug === slug);
+}
