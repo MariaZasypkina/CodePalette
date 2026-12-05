@@ -4,6 +4,18 @@
 // added at the top, newest first. Holiday posts are NOT published here.
 export const blogPosts = [
   {
+    slug: "what-we-hand-over-with-your-website",
+    title: "What we hand over with your website",
+    date: "2026-12-04",
+    dateLabel: "December 4, 2026",
+    image: "/blog/website-handover-keys-framed.jpg",
+    excerpt: "When we finish a website, we hand over the keys, not just the site.",
+    body: [
+      "When we finish a website, we hand over the keys, not just the site. You get the logins, the domain, and a short guide that shows how to change text, swap a photo, and add a page, all in plain words. Nothing is locked away where only we can reach it.",
+      "A website should belong to the business it serves, and that means you can run it yourself on a normal Tuesday, without calling us for every small change. Of course we are still here when you want help. But the site is yours, and so is the freedom to use it.",
+    ],
+  },
+  {
     slug: "your-website-works-while-you-sleep",
     title: "Your website works while you sleep",
     date: "2026-12-02",
