@@ -4,6 +4,18 @@
 // added at the top, newest first. Holiday posts are NOT published here.
 export const blogPosts = [
   {
+    slug: "how-we-test-a-website-before-it-goes-live",
+    title: "How we test a website before it goes live",
+    date: "2026-12-09",
+    dateLabel: "December 9, 2026",
+    image: "/blog/website-testing-before-launch-framed.jpg",
+    excerpt: "Before a website goes live, we test it the way a real visitor would.",
+    body: [
+      "Before a website goes live, we test it the way a real visitor would. We click every link, fill in every form, and try to break things on purpose. Then we open it on an old phone and a slow connection, because that is how plenty of people will meet it.",
+      "Most of what we find is small: a button that sits too low, a photo that loads too slowly, a sentence that only made sense to us. Fixing those things before launch is cheap. Fixing them after a customer has already left is not. If your site has never had that kind of look-over, we would love to give it one.",
+    ],
+  },
+  {
     slug: "what-we-hand-over-with-your-website",
     title: "What we hand over with your website",
     date: "2026-12-04",
