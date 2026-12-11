@@ -4,6 +4,18 @@
 // added at the top, newest first. Holiday posts are NOT published here.
 export const blogPosts = [
   {
+    slug: "should-your-website-show-your-prices",
+    title: "Should your website show your prices?",
+    date: "2026-12-07",
+    dateLabel: "December 7, 2026",
+    image: "https://drive.google.com/thumbnail?id=1L0UsmbjYtnwbV6fo2HXxwI4dUL-vWK6m&sz=w2000",
+    excerpt: "Should your website show your prices?",
+    body: [
+      "Should your website show your prices? A lot of small businesses hide them, worried a number will scare people off before they ever get in touch. We think the opposite is true. A price, even a starting price, tells a visitor you respect their time. It filters out the people who were never going to buy, and brings you the ones who already know the ballpark.",
+      "You do not have to list every option. A simple 'most projects start at...' is enough to start an honest conversation. If your site still hides the numbers, it is worth asking what that silence is costing you.",
+    ],
+  },
+  {
     slug: "how-we-test-a-website-before-it-goes-live",
     title: "How we test a website before it goes live",
     date: "2026-12-09",
