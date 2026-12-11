@@ -8,7 +8,7 @@ export const blogPosts = [
     title: "How we test a website before it goes live",
     date: "2026-12-09",
     dateLabel: "December 9, 2026",
-    image: "/blog/website-testing-before-launch-framed.jpg",
+    image: "https://drive.google.com/uc?id=1cxexVKQnztjbT2B-qL6EifoI_uIxJDDy&export=download",
     excerpt: "Before a website goes live, we test it the way a real visitor would.",
     body: [
       "Before a website goes live, we test it the way a real visitor would. We click every link, fill in every form, and try to break things on purpose. Then we open it on an old phone and a slow connection, because that is how plenty of people will meet it.",
