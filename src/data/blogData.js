@@ -4,6 +4,18 @@
 // added at the top, newest first. Holiday posts are NOT published here.
 export const blogPosts = [
   {
+    slug: "check-your-holiday-hours-before-your-customers-do",
+    title: "Check your holiday hours before your customers do",
+    date: "2026-12-14",
+    dateLabel: "December 14, 2026",
+    image: "https://drive.google.com/thumbnail?id=1XpXGGya8ug92q8dvwTbScKOx6sOHde_u&sz=w2000",
+    excerpt: "Before the holidays take over your calendar, take five minutes to check what your website says about your hours.",
+    body: [
+      "Before the holidays take over your calendar, take five minutes to check what your website says about your hours. Plenty of small businesses close early, take a few days off, or run longer hours in December, and then forget to tell anyone online. A customer who drives over and finds a locked door rarely gives you a second chance.",
+      "Put your holiday hours where people will actually see them, on the homepage and the contact page, and update your Google listing too. It is a small job. It saves real frustration, yours and theirs. If updating your site feels like one thing too many this month, we can help.",
+    ],
+  },
+  {
     slug: "should-your-website-show-your-prices",
     title: "Should your website show your prices?",
     date: "2026-12-07",
