@@ -4,6 +4,18 @@
 // added at the top, newest first. Holiday posts are NOT published here.
 export const blogPosts = [
   {
+    slug: "the-first-call-with-us-is-mostly-questions",
+    title: "The first call with us is mostly questions",
+    date: "2026-12-16",
+    dateLabel: "December 16, 2026",
+    image: "https://drive.google.com/thumbnail?id=1ijLoIqZ8Sh0x6g-1iCj_xXM2cmZLvuLG&sz=w2000",
+    excerpt: "The first call with us is mostly questions.",
+    body: [
+      "The first call with us is mostly questions. What do you sell, who buys it, and what do people usually ask before they get in touch? We also ask what is not working now, because a new site should fix a real problem, not just look newer.",
+      "You do not need a finished plan or the right words for it. Bring the rough version. By the end, we will tell you plainly what we would build, what it would cost, and whether we are the right people for it. No pressure either way.",
+    ],
+  },
+  {
     slug: "check-your-holiday-hours-before-your-customers-do",
     title: "Check your holiday hours before your customers do",
     date: "2026-12-14",
