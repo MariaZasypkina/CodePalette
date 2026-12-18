@@ -4,6 +4,18 @@
 // added at the top, newest first. Holiday posts are NOT published here.
 export const blogPosts = [
   {
+    slug: "launching-a-website-is-not-the-finish-line",
+    title: "Launching a website is not the finish line",
+    date: "2026-12-18",
+    dateLabel: "December 18, 2026",
+    image: "https://drive.google.com/thumbnail?id=1kX5F0CLYeyRza1sQFpeBqAbVwXXlEGne&sz=w2000",
+    excerpt: "Launching a website is not the finish line, even though it feels like one.",
+    body: [
+      "Launching a website is not the finish line, even though it feels like one. After launch, software needs updates, backups need checking, and contact forms need an occasional test to make sure messages still arrive. Links break, hours change, and a photo that looked fine in June can feel dated by December.",
+      "None of this takes long when it is done regularly. It only gets expensive when it is ignored for a year. If your site has been running on its own for a while, a quick check now can save you a bigger repair later.",
+    ],
+  },
+  {
     slug: "the-first-call-with-us-is-mostly-questions",
     title: "The first call with us is mostly questions",
     date: "2026-12-16",
