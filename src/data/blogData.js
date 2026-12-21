@@ -4,6 +4,18 @@
 // added at the top, newest first. Holiday posts are NOT published here.
 export const blogPosts = [
   {
+    slug: "a-quiet-week-is-a-good-time-to-look-at-your-website",
+    title: "A quiet week is a good time to look at your website",
+    date: "2026-12-21",
+    dateLabel: "December 21, 2026",
+    image: "https://drive.google.com/thumbnail?id=13Zt8ft-K2JD2Bw0UlR8MQ6f4lVQqo5Ko&sz=w2000",
+    excerpt: "The week between Christmas and New Year is quiet for a lot of small businesses.",
+    body: [
+      "The week between Christmas and New Year is quiet for a lot of small businesses. Phones slow down, inboxes empty out, and there is finally a little room to breathe. It is also a good time to look at your website with fresh eyes. Is the phone number still right? Do the photos still look like your business? Is there a service you added this year that never made it onto the site?",
+      "Small updates like those take an afternoon, and January visitors will notice. If you would rather hand the list to someone else, we are happy to help.",
+    ],
+  },
+  {
     slug: "launching-a-website-is-not-the-finish-line",
     title: "Launching a website is not the finish line",
     date: "2026-12-18",
