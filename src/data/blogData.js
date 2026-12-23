@@ -4,6 +4,18 @@
 // added at the top, newest first. Holiday posts are NOT published here.
 export const blogPosts = [
   {
+    slug: "you-see-your-website-taking-shape-as-we-build-it",
+    title: "You see your website taking shape as we build it",
+    date: "2026-12-23",
+    dateLabel: "December 23, 2026",
+    image: "https://drive.google.com/thumbnail?id=1Pf9qNX5gBrHGW9CGMcXWUPfNDzDyxGDc&sz=w2000",
+    excerpt: "When we build a website, you don't have to wait until the end to see it.",
+    body: [
+      "When we build a website, you don't have to wait until the end to see it. We share a preview link early, while the pages are still rough, so you can click around and tell us what feels wrong. That's the easiest time to change direction. A section can move, a photo can go, and the words can get simpler before anything is polished.",
+      "By launch day, there should be no big surprises, just a site you've already met. If that sounds like a calmer way to build, we'd love to talk.",
+    ],
+  },
+  {
     slug: "a-quiet-week-is-a-good-time-to-look-at-your-website",
     title: "A quiet week is a good time to look at your website",
     date: "2026-12-21",
